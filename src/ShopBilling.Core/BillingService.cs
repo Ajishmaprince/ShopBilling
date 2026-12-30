@@ -29,7 +29,6 @@ public class BillingService
     {
         decimal taxable = subtotal - discount;
         decimal gst = taxable * 0.18m;
-
         return taxable + gst;
     }
 }
